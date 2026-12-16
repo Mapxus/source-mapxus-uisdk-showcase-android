@@ -249,6 +249,12 @@ object ConfigHolder {
             configBuilder.enableVRNavigation = value
         }
 
+    var enableBuildingLineValid: Boolean
+        get() = configBuilder.enableBuildingLineValid
+        set(value) {
+            configBuilder.enableBuildingLineValid = value
+        }
+
     var enableBearingCalibration: Boolean
         get() = configBuilder.enableBearingCalibration
         set(value) {

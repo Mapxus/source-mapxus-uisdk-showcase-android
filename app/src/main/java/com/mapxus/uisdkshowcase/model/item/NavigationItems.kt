@@ -62,3 +62,8 @@ object EnableVRNavigation : Item {
     override val photoResInt: Int = R.drawable.ic_launcher_background
 }
 
+object EnableBuildingLineValid : Item {
+    override val title: String = "Enable Building Line Valid"
+    override val description: String = "Toggle building line validation"
+    override val photoResInt: Int = R.drawable.ic_launcher_background
+}

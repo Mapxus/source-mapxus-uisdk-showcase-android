@@ -2,6 +2,7 @@ package com.mapxus.uisdkshowcase.model.module
 
 import com.mapxus.uisdkshowcase.model.item.Item
 import com.mapxus.uisdkshowcase.model.item.EnableBearingCalibration
+import com.mapxus.uisdkshowcase.model.item.EnableBuildingLineValid
 import com.mapxus.uisdkshowcase.model.item.EnableReroute
 import com.mapxus.uisdkshowcase.model.item.EnableVRNavigation
 import com.mapxus.uisdkshowcase.model.item.MaximumRoutePlanningDistance
@@ -22,6 +23,7 @@ object NavigationModule : Module {
         RouteRenderMode,
         EnableReroute,
         EnableVRNavigation,
+        EnableBuildingLineValid,
         EnableBearingCalibration,
 //        NoRouteAvailableTitle,
         NoRouteAvailableMessage

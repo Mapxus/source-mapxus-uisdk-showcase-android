@@ -11,6 +11,7 @@ import com.mapxus.uisdkshowcase.model.item.CopyrightConfig
 import com.mapxus.uisdkshowcase.model.item.EventModuleTitle
 import com.mapxus.uisdkshowcase.model.item.EventOverviewTitle
 import com.mapxus.uisdkshowcase.model.item.EnableBearingCalibration
+import com.mapxus.uisdkshowcase.model.item.EnableBuildingLineValid
 import com.mapxus.uisdkshowcase.model.item.EnablePoiLiveStatus
 import com.mapxus.uisdkshowcase.model.item.EnableReroute
 import com.mapxus.uisdkshowcase.model.item.EnableVRNavigation
@@ -98,6 +99,7 @@ fun Item.Screen(onBack: () -> Unit) {
         RouteRenderMode -> RouteRenderModeScreen(this, onBack = onBack)
         EnableReroute -> EnableRerouteScreen(this, onBack = onBack)
         EnableVRNavigation -> EnableVRNavigationScreen(this, onBack = onBack)
+        EnableBuildingLineValid -> EnableBuildingLineValidScreen(this, onBack = onBack)
         EnableBearingCalibration -> EnableBearingCalibrationScreen(this, onBack = onBack)
         NoRouteAvailableTitle -> NoRouteAvailableTitleScreen(this, onBack = onBack)
         NoRouteAvailableMessage -> NoRouteAvailableMessageScreen(this, onBack = onBack)
